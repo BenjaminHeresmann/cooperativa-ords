@@ -1,0 +1,20 @@
+# Ignorar archivos temporales y de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignorar archivos de editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignorar archivos de log
+*.log
+
+# Ignorar archivos de respaldo
+*.bak
+*.backup
+*_OLD.*
+*_old.*

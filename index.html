@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COOPERATIVA - Sistema de Gestión</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>COOPERATIVA</h1>
+            <p>Sistema de Gestión Integral</p>
+        </header>
+
+        <!-- Tabs de navegación -->
+        <nav class="tabs">
+            <button class="tab active" data-tab="socios">Socios</button>
+            <button class="tab" data-tab="productos">Productos</button>
+            <button class="tab" data-tab="creditos">Créditos</button>
+            <button class="tab" data-tab="estadisticas">Estadísticas</button>
+        </nav>
+
+        <!-- Contenido de Socios -->
+        <div id="tab-socios" class="tab-content active">
+            <div class="section">
+                <h2>Buscar Socio</h2>
+                <div class="search-box">
+                    <input type="number" id="buscarSocioId" placeholder="Número de Socio (ej: 1)" min="1">
+                    <button onclick="buscarSocio()">Buscar</button>
+                    <button onclick="listarSocios()">Listar Todos</button>
+                </div>
+                <div class="search-box">
+                    <input type="number" id="productosSocioId" placeholder="Productos de Socio N° (ej: 1)" min="1">
+                    <button onclick="listarProductosSocio()">Productos del Socio</button>
+                    <input type="number" id="creditosSocioId" placeholder="Créditos de Socio N° (ej: 1)" min="1">
+                    <button onclick="listarCreditosSocio()">Créditos del Socio</button>
+                </div>
+                <div id="resultadoSocios" class="resultado"></div>
+                <div id="resultadoProductosSocio" class="resultado"></div>
+                <div id="resultadoCreditosSocio" class="resultado"></div>
+            </div>
+        <!-- Contenido de Estadísticas -->
+        <div id="tab-estadisticas" class="tab-content">
+            <div class="section">
+                <h2>Estadísticas Generales</h2>
+                <button onclick="mostrarEstadisticas()">Ver Estadísticas</button>
+                <div id="resultadoEstadisticas" class="resultado"></div>
+            </div>
+        </div>
+        </div>
+
+        <!-- Contenido de Productos -->
+        <div id="tab-productos" class="tab-content">
+            <div class="section">
+                <h2>Productos de Inversión</h2>
+                <button onclick="listarProductos()">Listar Todos los Productos</button>
+                <div id="resultadoProductos" class="resultado"></div>
+            </div>
+        </div>
+
+        <!-- Contenido de Créditos -->
+        <div id="tab-creditos" class="tab-content">
+            <div class="section">
+                <h2>Créditos</h2>
+                <button onclick="listarCreditos()">Listar Todos los Créditos</button>
+                <div id="resultadoCreditos" class="resultado"></div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Cooperativa © 2025 | Conectado a Oracle Autonomous Database</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
